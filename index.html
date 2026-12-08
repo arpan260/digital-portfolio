@@ -1,0 +1,506 @@
+
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>Arpan Sharma | Web Content &amp; Digital Operations Portfolio</title>
+ <meta name="description" content="Portfolio of Arpan Sharma — London-based Web Content Editor, CMS Administrator, and Digital
+Operations Specialist with full UK Right to Work." />
+ <script src="https://cdn.tailwindcss.com"></script>
+ <link rel="preconnect" href="https://fonts.googleapis.com" />
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+ <link href="https://fonts.googleapis.com/css2?
+family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+
+
+
+ <script>
+ tailwind.config = {
+ theme: {
+ extend: {
+ fontFamily: {
+ sans: ['Inter', 'sans-serif'],
+ display: ['Plus Jakarta Sans', 'sans-serif'],
+ },
+ colors: {
+ obsidian: '#0F172A',
+ slateDark: '#1E293B',
+ brass: '#C59B5F',
+ brassHover: '#B0864B',
+ warmIvory: '#FAF9F6',
+ softSand: '#F1EFEA',
+ }
+ }
+ }
+ }
+ </script>
+</head>
+<body class="bg-warmIvory text-obsidian font-sans antialiased selection:bg-brass selection:text-white">
+ <!-- Top Availability & Location Banner -->
+ <div class="bg-obsidian text-slate-200 text-xs sm:text-sm py-2.5 px-4 border-b border-slate-800">
+ <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+ <div class="flex items-center gap-2">
+ <span class="inline-block w-2 h-2 rounded-full bg-emerald-400" aria-hidden="true"></span>
+ <span>Based in Wembley, London &bull; Available for Immediate Start</span>
+ </div>
+ <div class="font-medium text-brass">
+ Full Unrestricted UK Right to Work (No Visa Sponsorship Required)
+ </div>
+ </div>
+ </div>
+ <!-- Navigation Header -->
+ <header class="sticky top-0 z-50 bg-warmIvory/95 backdrop-blur border-b border-slate-200/80">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+    <a href="#top" class="font-display font-bold text-lg tracking-tight text-obsidian flex items-center gap-2.5">
+      <span class="w-8 h-8 rounded bg-obsidian text-brass flex items-center justify-center text-sm font-bold">AS</span>
+      <span>Arpan Sharma</span>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-700">
+      <a href="#expertise" class="hover:text-obsidian transition-colors">Core Expertise</a>
+      <a href="#projects" class="hover:text-obsidian transition-colors">Selected Work</a>
+      <a href="#background" class="hover:text-obsidian transition-colors">Experience</a>
+      <a href="#contact" class="px-4 py-2 rounded bg-obsidian text-white hover:bg-slateDark transition-colors">Get in Touch</a>
+    </nav>
+
+    <!-- Mobile Hamburger / Cross Button -->
+   <button
+  id="mobile-menu-btn"
+  type="button"
+  aria-label="Toggle Menu"
+  aria-expanded="false"
+  class="md:hidden p-2 rounded text-obsidian hover:bg-slate-200/70 focus:outline-none focus-visible:ring-2 focus-visible:ring-brass"
+>
+
+      <!-- Hamburger Icon (3 lines) -->
+      <svg id="icon-hamburger" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+      <!-- Cross Icon (X) -->
+      <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Dropdown Menu -->
+  <nav
+    id="mobile-menu"
+    aria-label="Mobile Navigation"
+    class="hidden md:hidden bg-warmIvory border-b border-slate-200 px-4 pt-3 pb-5 space-y-3 text-sm font-medium text-slate-700"
+  >
+    <a href="#expertise" class="mobile-link block py-2 hover:text-obsidian">Core Expertise</a>
+    <a href="#projects" class="mobile-link block py-2 hover:text-obsidian">Selected Work</a>
+    <a href="#background" class="mobile-link block py-2 hover:text-obsidian">Experience</a>
+    <a href="#contact" class="mobile-link block text-center px-4 py-2.5 rounded bg-obsidian text-white hover:bg-slateDark">Get in Touch</a>
+  </nav>
+</header>
+
+ <main id="top">
+
+    
+<!-- Modern Editorial Hero Section -->
+<section
+  id="top"
+  class="relative overflow-hidden bg-gradient-to-b from-warmIvory via-warmIvory to-softSand/60 border-b border-slate-200/80 py-20 md:py-28"
+>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+    
+    <!-- Left Column: Editorial Headline & CTAs -->
+    <div class="lg:col-span-7 space-y-6">
+      <!-- Pulsing Availability Pill -->
+      <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-obsidian text-warmIvory text-xs font-medium tracking-wide shadow-sm">
+        <span class="relative flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+        </span>
+        <span>Wembley, London &bull; Full UK Right to Work (No Sponsorship Needed)</span>
+      </div>
+
+      <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[3.25rem] text-obsidian leading-[1.12] tracking-tight">
+        Web Content Editor &amp; <span class="text-brass">Digital Operations</span> Specialist
+      </h1>
+
+      <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+        Crafting accessible, SEO-ready web pages and managing structured CMS workflows across WordPress, HTML5, and Tailwind CSS. Combining precision front-end execution with calm, deadline-driven operational leadership.
+      </p>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-wrap items-center gap-4 pt-2">
+        <a
+          href="#projects"
+          class="inline-flex items-center gap-2 px-6 py-3.5 rounded bg-obsidian text-white font-medium text-sm hover:bg-slateDark transition-all shadow-sm"
+        >
+          <span>Explore Selected Work</span>
+          <svg class="w-4 h-4 text-brass" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+        <a
+          href="#contact"
+          class="inline-flex items-center px-6 py-3.5 rounded bg-white text-obsidian font-medium text-sm border border-slate-300 hover:border-obsidian transition-colors"
+        >
+          Contact Me
+        </a>
+      </div>
+
+      <!-- Quick Proof Strip -->
+      <div class="pt-4 border-t border-slate-200/80 flex flex-wrap gap-x-8 gap-y-2 text-xs font-medium text-slate-500 uppercase tracking-wider">
+        <span>&#10003; WCAG 2.1 AA Compliant</span>
+        <span>&#10003; WordPress &amp; Elementor</span>
+        <span>&#10003; On-Page SEO &amp; UK Copy</span>
+      </div>
+    </div>
+
+    <!-- Right Column: Visual Quality & Publishing Scorecard -->
+    <div class="lg:col-span-5">
+      <div class="bg-obsidian text-warmIvory rounded-xl p-6 sm:p-7 shadow-2xl border border-slate-800 relative">
+        <!-- Window Top Bar -->
+        <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-800">
+          <div class="flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-brass"></span>
+          </div>
+          <span class="text-[11px] font-mono uppercase tracking-widest text-slate-400">Publishing Standard</span>
+        </div>
+
+        <!-- Quality Metrics -->
+        <div class="space-y-4">
+          <div class="bg-slateDark/90 p-4 rounded-lg border border-slate-700/70">
+            <div class="flex items-center justify-between text-xs mb-1.5">
+              <span class="text-slate-300 font-medium">WCAG 2.1 AA Accessibility</span>
+              <span class="text-brass font-semibold">100% Verified</span>
+            </div>
+            <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+              <div class="bg-brass h-full w-full rounded-full"></div>
+            </div>
+          </div>
+
+          <div class="bg-slateDark/90 p-4 rounded-lg border border-slate-700/70">
+            <div class="flex items-center justify-between text-xs mb-1.5">
+              <span class="text-slate-300 font-medium">Semantic HTML5 &amp; On-Page SEO</span>
+              <span class="text-emerald-400 font-semibold">Optimised</span>
+            </div>
+            <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+              <div class="bg-emerald-400 h-full w-[96%] rounded-full"></div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 pt-1">
+            <div class="bg-slateDark/60 p-3.5 rounded-lg border border-slate-800">
+              <p class="text-[11px] uppercase tracking-wider text-slate-400">Primary Stack</p>
+              <p class="text-sm font-semibold text-white mt-1">WordPress &amp; Tailwind</p>
+            </div>
+            <div class="bg-slateDark/60 p-3.5 rounded-lg border border-slate-800">
+              <p class="text-[11px] uppercase tracking-wider text-slate-400">UK Compliance</p>
+              <p class="text-sm font-semibold text-white mt-1">CPD &amp; RoSPA Certified</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+ 
+<!-- Core Expertise Grid -->
+<section id="expertise" class="py-20 sm:py-24 px-4 sm:px-6 max-w-6xl mx-auto">
+  <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+    <div class="max-w-2xl">
+      <p class="text-xs uppercase tracking-[0.2em] text-brassHover font-semibold">Capabilities</p>
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-obsidian mt-2 tracking-tight">
+        Technical &amp; Editorial Skillset
+      </h2>
+      <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+        Combining hands-on front-end markup knowledge with disciplined content governance and digital publishing workflows.
+      </p>
+    </div>
+    <span class="text-xs font-mono uppercase tracking-wider text-slate-500 border-b border-brass/50 pb-1 self-start md:self-auto">
+      04 Core Pillars
+    </span>
+  </div>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    <!-- Card 01 -->
+    <article class="group relative bg-white border border-slate-200/90 rounded-xl p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-brass/60 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+      <span class="absolute inset-x-0 top-0 h-1 bg-obsidian group-hover:bg-brass transition-colors duration-300"></span>
+      <div>
+        <div class="flex items-center justify-between mb-5">
+          <span class="w-9 h-9 rounded-lg bg-obsidian text-brass flex items-center justify-center font-display font-bold text-xs tracking-wider">
+            01
+          </span>
+          <svg class="w-5 h-5 text-slate-400 group-hover:text-brass transition-colors" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-base text-obsidian">Front-End Markup</h3>
+        <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+          Semantic HTML5, CSS3, Tailwind CSS, and Bootstrap for responsive layouts, clean forms, and fast-loading web pages.
+        </p>
+      </div>
+      <div class="pt-5 mt-5 border-t border-slate-100 flex flex-wrap gap-1.5">
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">HTML5 / CSS3</span>
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">Tailwind</span>
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">Bootstrap</span>
+      </div>
+    </article>
+
+    <!-- Card 02 -->
+    <article class="group relative bg-white border border-slate-200/90 rounded-xl p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-brass/60 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+      <span class="absolute inset-x-0 top-0 h-1 bg-obsidian group-hover:bg-brass transition-colors duration-300"></span>
+      <div>
+        <div class="flex items-center justify-between mb-5">
+          <span class="w-9 h-9 rounded-lg bg-obsidian text-brass flex items-center justify-center font-display font-bold text-xs tracking-wider">
+            02
+          </span>
+          <svg class="w-5 h-5 text-slate-400 group-hover:text-brass transition-colors" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-base text-obsidian">CMS &amp; E-Commerce</h3>
+        <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+          WordPress administration, Gutenberg block editing, Elementor page building, menu architecture, and custom CSS overrides.
+        </p>
+      </div>
+      <div class="pt-5 mt-5 border-t border-slate-100 flex flex-wrap gap-1.5">
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">WordPress</span>
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">Elementor</span>
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">Custom CSS</span>
+      </div>
+    </article>
+
+    <!-- Card 03 -->
+    <article class="group relative bg-white border border-slate-200/90 rounded-xl p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-brass/60 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+      <span class="absolute inset-x-0 top-0 h-1 bg-obsidian group-hover:bg-brass transition-colors duration-300"></span>
+      <div>
+        <div class="flex items-center justify-between mb-5">
+          <span class="w-9 h-9 rounded-lg bg-obsidian text-brass flex items-center justify-center font-display font-bold text-xs tracking-wider">
+            03
+          </span>
+          <svg class="w-5 h-5 text-slate-400 group-hover:text-brass transition-colors" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-base text-obsidian">Accessibility (WCAG)</h3>
+        <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+          Strict adherence to WCAG 2.1 AA guidelines: logical heading hierarchy, descriptive alt text, clear link labels, and high contrast.
+        </p>
+      </div>
+      <div class="pt-5 mt-5 border-t border-slate-100 flex flex-wrap gap-1.5">
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">WCAG 2.1 AA</span>
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">Alt Text</span>
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">ARIA</span>
+      </div>
+    </article>
+
+    <!-- Card 04 -->
+    <article class="group relative bg-white border border-slate-200/90 rounded-xl p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-brass/60 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+      <span class="absolute inset-x-0 top-0 h-1 bg-obsidian group-hover:bg-brass transition-colors duration-300"></span>
+      <div>
+        <div class="flex items-center justify-between mb-5">
+          <span class="w-9 h-9 rounded-lg bg-obsidian text-brass flex items-center justify-center font-display font-bold text-xs tracking-wider">
+            04
+          </span>
+          <svg class="w-5 h-5 text-slate-400 group-hover:text-brass transition-colors" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-base text-obsidian">SEO &amp; Content Quality</h3>
+        <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+          Meta titles, descriptions, semantic structure, UK plain-English copy editing, and structured quality assurance before publishing.
+        </p>
+      </div>
+      <div class="pt-5 mt-5 border-t border-slate-100 flex flex-wrap gap-1.5">
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">On-Page SEO</span>
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">UK Copy</span>
+        <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-softSand text-slate-700">QA Checks</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+ <!-- Selected Projects Showcase -->
+ <section id="projects" class="bg-softSand py-16 sm:py-20 px-4 sm:px-6 border-y border-slate-200/80">
+ <div class="max-w-6xl mx-auto">
+ <div class="max-w-2xl mb-12">
+ <p class="text-xs uppercase tracking-[0.2em] text-brassHover font-semibold">Portfolio</p>
+ <h2 class="font-display text-2xl sm:text-3xl font-bold text-obsidian mt-2">
+ Live Web &amp; Content Projects
+ </h2>
+ <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+ Production-ready web builds demonstrating responsive design, structured navigation, and clear user-focused content.
+ </p>
+ </div>
+ <div class="grid md:grid-cols-3 gap-8">
+ <!-- Project 1 -->
+ <article class="bg-white border border-slate-200 rounded-lg overflow-hidden flex flex-col justify-between shadow-sm">
+ <div>
+ <div class="bg-obsidian px-6 py-4 flex items-center justify-between border-b border-slate-800">
+ <span class="text-xs font-semibold uppercase tracking-wider text-brass">Multi-Page Web Build</span>
+ <span class="text-xs text-slate-400">HTML5 &bull; CSS3</span>
+ </div>
+ <div class="p-6">
+ <h3 class="font-display font-bold text-lg text-obsidian">NEX Events &amp; Venue Platform</h3>
+ <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+ A structured multi-page hospitality and venue website featuring service breakdowns, custom booking enquiry
+forms, and intuitive navigation.
+ </p>
+ </div>
+ </div>
+ <div class="px-6 pb-6 pt-2">
+ <a href="https://arpan260.github.io/nexre/" target="_blank" rel="noopener noreferrer" class="inline-flex itemscenter gap-2 text-sm font-semibold text-obsidian hover:text-brassHover transition-colors">
+ <span>View Live Website</span>
+ <span aria-hidden="true">&rarr;</span>
+ </a>
+ </div>
+ </article>
+ <!-- Project 2 -->
+ <article class="bg-white border border-slate-200 rounded-lg overflow-hidden flex flex-col justify-between shadow-sm">
+ <div>
+ <div class="bg-obsidian px-6 py-4 flex items-center justify-between border-b border-slate-800">
+ <span class="text-xs font-semibold uppercase tracking-wider text-brass">Product Landing Page</span>
+ <span class="text-xs text-slate-400">Semantic HTML &bull; UI</span>
+ </div>
+ <div class="p-6">
+ <h3 class="font-display font-bold text-lg text-obsidian">Software Product Showcase</h3>
+ <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+ Clean, conversion-focused software landing page built from scratch with semantic markup, clear visual
+hierarchy, and scannable feature blocks.
+ </p>
+ </div>
+ </div>
+ <div class="px-6 pb-6 pt-2">
+ <a href="https://arpan260.github.io/htmlcss/" target="_blank" rel="noopener noreferrer" class="inline-flex itemscenter gap-2 text-sm font-semibold text-obsidian hover:text-brassHover transition-colors">
+ <span>View Live Website</span>
+ <span aria-hidden="true">&rarr;</span>
+ </a>
+ </div>
+ </article>
+ <!-- Project 3 -->
+ <article class="bg-white border border-slate-200 rounded-lg overflow-hidden flex flex-col justify-between shadow-sm">
+ <div>
+ <div class="bg-obsidian px-6 py-4 flex items-center justify-between border-b border-slate-800">
+ <span class="text-xs font-semibold uppercase tracking-wider text-brass">Responsive Framework</span>
+ <span class="text-xs text-slate-400">Bootstrap &bull; Grid</span>
+ </div>
+
+ <div class="p-6">
+ <h3 class="font-display font-bold text-lg text-obsidian">Interactive Component Layout</h3>
+ <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+ Responsive layout demonstrating mobile-first navigation, interactive carousels, structured content cards, and
+cross-device consistency.
+ </p>
+ </div>
+ </div>
+ <div class="px-6 pb-6 pt-2">
+ <a href="https://arpan260.github.io/bootstrap/" target="_blank" rel="noopener noreferrer" class="inline-flex
+items-center gap-2 text-sm font-semibold text-obsidian hover:text-brassHover transition-colors">
+ <span>View Live Website</span>
+ <span aria-hidden="true">&rarr;</span>
+ </a>
+ </div>
+ </article>
+ </div>
+ </div>
+ </section>
+ <!-- Transferable Background & Operational Strengths -->
+ <!-- Professional Profile Section -->
+<section id="background" class="py-20 sm:py-24 px-4 sm:px-6 max-w-6xl mx-auto">
+  <div class="grid lg:grid-cols-12 gap-10 items-start">
+    <div class="lg:col-span-5">
+      <p class="text-xs uppercase tracking-[0.2em] text-brassHover font-semibold">Professional Profile</p>
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-obsidian mt-2 tracking-tight">
+        Operational Discipline Meets Digital Execution
+      </h2>
+      <p class="text-slate-600 mt-4 text-sm sm:text-base leading-relaxed">
+        Prior leadership in business ownership and high-volume operations in Kathmandu and Sydney translates directly into dependable web content management and calm deadline delivery.
+      </p>
+    </div>
+
+    <div class="lg:col-span-7 grid sm:grid-cols-2 gap-6">
+      <div class="group relative bg-white border border-slate-200/90 rounded-xl p-6 shadow-sm hover:border-brass/60 transition-colors overflow-hidden">
+        <span class="absolute inset-x-0 top-0 h-1 bg-obsidian group-hover:bg-brass transition-colors"></span>
+        <div class="w-9 h-9 rounded-lg bg-softSand text-obsidian flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-brassHover" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-base text-obsidian">Stakeholder &amp; Client Focus</h3>
+        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+          Experienced in translating business requirements into clear customer-facing communication, managing expectations, and maintaining brand trust.
+        </p>
+      </div>
+
+      <div class="group relative bg-white border border-slate-200/90 rounded-xl p-6 shadow-sm hover:border-brass/60 transition-colors overflow-hidden">
+        <span class="absolute inset-x-0 top-0 h-1 bg-obsidian group-hover:bg-brass transition-colors"></span>
+        <div class="w-9 h-9 rounded-lg bg-softSand text-obsidian flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-brassHover" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-base text-obsidian">Accuracy &amp; Compliance</h3>
+        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+          Strong track record in UK workplace compliance (CPD/RoSPA certified), quality auditing, and zero-error content publication under tight deadlines.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+ </main>
+
+
+ <!-- Contact Footer -->
+<!-- Contact Footer -->
+<footer id="contact" class="bg-obsidian text-white py-14 px-4 sm:px-6 border-t border-slate-800">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+    <div>
+      <p class="text-xs uppercase tracking-[0.2em] text-brass font-semibold">Direct Contact</p>
+      <h2 class="font-display text-2xl font-bold mt-1">Arpan Sharma</h2>
+      <p class="text-slate-400 text-sm mt-1">Wembley, North West London &bull; Full UK Right to Work</p>
+    </div>
+    <div class="flex flex-col sm:flex-row gap-4 sm:items-center text-sm">
+      <a
+        href="mailto:arpan2600@gmail.com"
+        class="inline-flex items-center gap-2.5 px-5 py-3 rounded bg-brass text-obsidian font-semibold hover:bg-brassHover transition-colors"
+      >
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg>
+        <span>arpan2600@gmail.com</span>
+      </a>
+      <a
+        href="tel:07403423475"
+        class="inline-flex items-center gap-2.5 px-5 py-3 rounded border border-slate-700 text-slate-200 hover:border-brass hover:text-white transition-colors"
+      >
+        <svg class="w-4 h-4 text-brass shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+        </svg>
+        <span>07403 423 475</span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+ <!-- Back to Top Button -->
+<button
+  id="back-to-top"
+  type="button"
+  aria-label="Scroll back to top"
+  class="fixed bottom-6 right-6 z-40 hidden p-3 rounded-full bg-obsidian text-brass border border-brass/40 shadow-lg hover:bg-slateDark hover:scale-105 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-brass"
+>
+  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+  </svg>
+</button>
+
+ <script src="script.js"></script>
+</body>
+</html>
