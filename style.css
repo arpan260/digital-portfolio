@@ -135,7 +135,7 @@ h1 span { color: var(--accent); }
 .filter-button:hover, .filter-button.is-active { border-color: var(--deep); background: var(--deep); color: var(--deep-ink); }
 .filter-button span { color: #edc58e; }
 .filter-status { margin: 0 0 0 auto; color: var(--muted); font-size: .75rem; }
-.project-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 17px; align-items: stretch; }
+.project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; align-items: stretch; }
 .project-card { overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); box-shadow: 0 4px 14px rgb(26 37 32 / 4%); }
 .project-card[hidden] { display: none; }
 .project-image-link { position: relative; overflow: hidden; display: block; aspect-ratio: 1.65; background: var(--deep-raised); }
