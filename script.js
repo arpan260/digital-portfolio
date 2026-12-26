@@ -6,6 +6,7 @@ const backToTopButton = document.querySelector("#back-to-top");
 const filterButtons = [...document.querySelectorAll(".filter-button")];
 const projectCards = [...document.querySelectorAll(".project-card")];
 const filterStatus = document.querySelector("#filter-status");
+const projectTotal = document.querySelector("[data-project-total]");
 const copyStatus = document.querySelector("#copy-status");
 const inquiryForm = document.querySelector("#inquiry-form");
 const formStatus = document.querySelector("#form-status");
@@ -14,6 +15,17 @@ let wheelFrame = null;
 let autoScrollFrame = null;
 let isWheeling = false;
 let isAutoScrolling = false;
+
+const projectTotalText = String(projectCards.length).padStart(2, "0");
+if (projectTotal) projectTotal.textContent = `${projectTotalText} Live Builds`;
+filterButtons.forEach((button) => {
+  const count = projectCards.filter((card) =>
+    button.dataset.filter === "all" || card.dataset.category === button.dataset.filter
+  ).length;
+  const countElement = button.querySelector("[data-count-for]");
+  if (countElement) countElement.textContent = String(count).padStart(2, "0");
+});
+if (filterStatus) filterStatus.textContent = `Showing ${projectCards.length} projects`;
 
 function setTheme(theme) {
   root.dataset.theme = theme;
